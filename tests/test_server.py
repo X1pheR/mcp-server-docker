@@ -287,7 +287,7 @@ async def test_docker_exception_is_a_model_visible_tool_error(server, docker_cli
     async with Client(server, raise_exceptions=True) as client:
         result = await client.call_tool("list_containers", {})
     assert result.is_error
-    assert "daemon unavailable" in result.content[0].text
+    assert result.content[0].text == "Error executing tool list_containers"
 
 
 @pytest.mark.anyio
