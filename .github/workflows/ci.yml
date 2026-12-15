@@ -17,3 +17,13 @@ jobs:
         uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
       - name: Run canonical repository verifier
         run: ./scripts/verify.sh
+      - name: Verify public SDLC downstream tracking contract
+        shell: bash
+        run: |
+          set -euo pipefail
+          artifact="${RUNNER_TEMP}/sdlc-conformance.py"
+          curl --fail --location --silent --show-error --retry 2 \
+            "https://raw.githubusercontent.com/X1pheR/resources/5a9123acbde4f15f2131df9e71db515383bccc64/scripts/sdlc/sdlc-conformance.py" \
+            --output "${artifact}"
+          echo "cb675c1c9f5ca4193b3d6e1e2ae14d148d8779d50dcb976147a5afbfe980d37e  ${artifact}" | sha256sum --check --status
+          python3 "${artifact}" --public-repo "${GITHUB_WORKSPACE}" --json

@@ -31,11 +31,11 @@ This behavior remains a not-yet-upstream-accepted downstream variation. [Upstrea
 
 ### Build-intermediate cleanup
 
-`build_image` passes `rm=True` and `forcerm=True` to the Docker SDK so build-intermediate containers are removed after successful and failed builds. The generic change is submitted upstream as [`ckreiling/mcp-server-docker#60`](https://github.com/ckreiling/mcp-server-docker/pull/60).
+`build_image` passes `rm=True` and `forcerm=True` to the Docker SDK so build-intermediate containers are removed after successful and failed builds. The generic change is tracked in the reopened upstream pull request [`ckreiling/mcp-server-docker#60`](https://github.com/ckreiling/mcp-server-docker/pull/60).
 
 ### Docker filter normalization
 
-Container, image and network filter models are serialized with unset optional values omitted. This avoids Docker SDK behavior changes caused by sending fields such as `label: null`. The generic change is submitted upstream as [`ckreiling/mcp-server-docker#59`](https://github.com/ckreiling/mcp-server-docker/pull/59).
+Container, image and network filter models are serialized with unset optional values omitted. This avoids Docker SDK behavior changes caused by sending fields such as `label: null`. The generic change is tracked in the reopened upstream pull request [`ckreiling/mcp-server-docker#59`](https://github.com/ckreiling/mcp-server-docker/pull/59).
 
 
 ### SSH transport dependency exclusion
@@ -92,7 +92,7 @@ This inline register is the product-owned logical-patch projection used by SDLC-
       "local_commits": [
         "2f6020b"
       ],
-      "checked_on": "2026-11-11",
+      "checked_on": "2026-12-14",
       "issue": "https://github.com/ckreiling/mcp-server-docker/issues/69",
       "pr": "https://github.com/ckreiling/mcp-server-docker/pull/61",
       "pr_state": "open"
@@ -104,7 +104,7 @@ This inline register is the product-owned logical-patch projection used by SDLC-
       "local_commits": [
         "2f6020b"
       ],
-      "checked_on": "2026-11-11",
+      "checked_on": "2026-12-14",
       "issue": "https://github.com/ckreiling/mcp-server-docker/issues/70",
       "pr": "https://github.com/ckreiling/mcp-server-docker/pull/71",
       "pr_state": "draft"
@@ -116,7 +116,7 @@ This inline register is the product-owned logical-patch projection used by SDLC-
       "local_commits": [
         "2f6020b"
       ],
-      "checked_on": "2026-11-11",
+      "checked_on": "2026-12-14",
       "issue": "https://github.com/ckreiling/mcp-server-docker/issues/62",
       "pr": "https://github.com/ckreiling/mcp-server-docker/pull/74",
       "pr_state": "draft"
@@ -128,7 +128,7 @@ This inline register is the product-owned logical-patch projection used by SDLC-
       "local_commits": [
         "2f6020b"
       ],
-      "checked_on": "2026-11-11",
+      "checked_on": "2026-12-14",
       "issue": "https://github.com/ckreiling/mcp-server-docker/issues/68",
       "pr": "https://github.com/ckreiling/mcp-server-docker/pull/60",
       "pr_state": "open"
@@ -140,7 +140,7 @@ This inline register is the product-owned logical-patch projection used by SDLC-
       "local_commits": [
         "2f6020b"
       ],
-      "checked_on": "2026-11-11",
+      "checked_on": "2026-12-14",
       "issue": "https://github.com/ckreiling/mcp-server-docker/issues/67",
       "pr": "https://github.com/ckreiling/mcp-server-docker/pull/59",
       "pr_state": "open"
@@ -152,7 +152,7 @@ This inline register is the product-owned logical-patch projection used by SDLC-
       "local_commits": [
         "2f6020b"
       ],
-      "checked_on": "2026-11-11",
+      "checked_on": "2026-12-14",
       "issue": "https://github.com/ckreiling/mcp-server-docker/issues/72",
       "pr": "https://github.com/ckreiling/mcp-server-docker/pull/73",
       "pr_state": "draft"
@@ -165,7 +165,7 @@ This inline register is the product-owned logical-patch projection used by SDLC-
         "49a43c7",
         "f56fed0"
       ],
-      "checked_on": "2026-11-11",
+      "checked_on": "2026-12-14",
       "temporary": true,
       "depends_on": [
         "DK-P01",
