@@ -31,11 +31,11 @@ This behavior remains a not-yet-upstream-accepted downstream variation. [Upstrea
 
 ### Build-intermediate cleanup
 
-`build_image` passes `rm=True` and `forcerm=True` to the Docker SDK so build-intermediate containers are removed after successful and failed builds. The generic change was submitted upstream and closed without merge as [`ckreiling/mcp-server-docker#60`](https://github.com/ckreiling/mcp-server-docker/pull/60).
+`build_image` passes `rm=True` and `forcerm=True` to the Docker SDK so build-intermediate containers are removed after successful and failed builds. The generic change is tracked in the reopened upstream pull request [`ckreiling/mcp-server-docker#60`](https://github.com/ckreiling/mcp-server-docker/pull/60).
 
 ### Docker filter normalization
 
-Container, image and network filter models are serialized with unset optional values omitted. This avoids Docker SDK behavior changes caused by sending fields such as `label: null`. The generic change was submitted upstream and closed without merge as [`ckreiling/mcp-server-docker#59`](https://github.com/ckreiling/mcp-server-docker/pull/59).
+Container, image and network filter models are serialized with unset optional values omitted. This avoids Docker SDK behavior changes caused by sending fields such as `label: null`. The generic change is tracked in the reopened upstream pull request [`ckreiling/mcp-server-docker#59`](https://github.com/ckreiling/mcp-server-docker/pull/59).
 
 
 ### SSH transport dependency exclusion
@@ -131,7 +131,7 @@ This inline register is the product-owned logical-patch projection used by SDLC-
       "checked_on": "2026-12-14",
       "issue": "https://github.com/ckreiling/mcp-server-docker/issues/68",
       "pr": "https://github.com/ckreiling/mcp-server-docker/pull/60",
-      "pr_state": "closed-unmerged"
+      "pr_state": "open"
     },
     {
       "id": "DK-P05",
